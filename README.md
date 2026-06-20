@@ -21,3 +21,4 @@ A curated list of tools, plugins, and resources for getting the most out of [Cla
 
 - [Super Voice Assistant](https://github.com/ykdojo/super-voice-assistant) - macOS voice assistant with global hotkeys. Transcribe speech to text with offline models or cloud-based Gemini API. Great for talking to Claude Code with your voice.
 - [Local Image Search](https://github.com/Eventual-Inc/local-image-search) - Privacy-first MCP server for searching your local images with natural language. 100% local, runs on Apple Silicon.
+- [ax](https://github.com/Necmttn/ax) - Local telemetry and recall graph for Claude Code and other coding agents. Tracks session cost, tool use, skills, routing, and hooks.
